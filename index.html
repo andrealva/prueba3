@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Una experiencia romántica con galería, música, contador de aniversario y video."
+    />
+    <title>Nuestra Historia — Plantilla Avanzada</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="java/script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <div class="floating-details" id="floating-details" aria-hidden="true"></div>
+
+      <section class="hero" aria-labelledby="main-title">
+        <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <span class="hero-kicker">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.7 4.3L6 9l4.3 1.7L12 15l1.7-4.3L18 9l-4.3-1.7L12 3Zm-7 9-.9 2.1L2 15l2.1.9L5 18l.9-2.1L8 15l-2.1-.9L5 12Zm14 2-1.3 3.2L14.5 18l3.2 1.3L19 22.5l1.3-3.2 3.2-1.3-3.2-1.3L19 14Z" /></svg>
+            Una historia escrita a dos
+          </span>
+          <p class="hero-date" data-short-date>14 · 02 · 2024</p>
+          <h1 id="main-title">
+            <span data-person-one>Dana</span>
+            <span class="hero-ampersand">&amp;</span>
+            <span data-person-two>Andre</span>
+          </h1>
+          <p class="hero-subtitle">
+            Esta página guarda un pedacito de todo lo que somos y de cada
+            momento que nos trajo hasta aquí.
+          </p>
+          <a href="#historia" class="story-link">
+            Descubre nuestra historia <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero-signature" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></svg>
+          <span>Desde <span data-together-since>14 de febrero de 2024</span></span>
+        </div>
+      </section>
+
+      <section class="music-section content-width" data-reveal>
+        <div class="music-card music-card-empty" id="music-card">
+          <!-- MÚSICA: la ruta se configura al inicio de java/script.js -->
+          <audio id="love-song" preload="metadata"></audio>
+          <div class="record" aria-hidden="true">
+            <div class="record-groove"></div>
+            <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></svg>
+          </div>
+          <div class="music-copy">
+            <span class="mini-label">Presiona play y sigue leyendo</span>
+            <strong id="music-title">Nuestra canción</strong>
+            <span id="music-subtitle">Espacio listo para tu archivo MP3</span>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-value" id="music-progress"></div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="play-button"
+            id="play-button"
+            aria-label="Añade un MP3 para activar el reproductor"
+            disabled
+          >
+            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 4 13 8-13 8V4Z" /></svg>
+            <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h4v16H7V4Zm6 0h4v16h-4V4Z" /></svg>
+          </button>
+        </div>
+      </section>
+
+      <section id="historia" class="story-intro content-width" data-reveal>
+        <span class="section-mark">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></svg>
+          Nuestra historia
+        </span>
+        <h2>Quince recuerdos.<br />Una vida por compartir.</h2>
+        <p>
+          Algunas historias se cuentan con palabras. La nuestra también se
+          reconoce en las miradas, en las risas y en todos esos momentos que
+          nunca queremos olvidar.
+        </p>
+      </section>
+
+      <div class="chapters content-width">
+        <!-- IMÁGENES: reemplaza imagenes/foto-01.jpg hasta foto-15.jpg.
+             Conserva los nombres y utiliza fotografías verticales. -->
+
+
+          <!-- IMAGENES-->
+
+
+
+
+        <section class="chapter">
+          <div class="chapter-copy" data-reveal>
+            <span class="chapter-number">01</span>
+            <span class="chapter-eyebrow">Capítulo I</span>
+            <h3>El día que todo comenzó</h3>
+            <p>Entre tantas casualidades, la vida encontró la manera perfecta de cruzar nuestros caminos. Aquel instante sencillo terminó convirtiéndose en el inicio de todo.</p>
+            <blockquote>“Hay encuentros que parecen casualidad, pero se sienten como destino.”</blockquote>
+          </div>
+          <div class="photo-cluster" data-reveal>
+            <figure class="photo-card photo-tall"><img src="imagenes/foto1.png" alt="Recuerdo 1 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>01</strong></figcaption></figure>
+            <figure class="photo-card photo-soft"><img src="imagenes/foto2.png" alt="Recuerdo 2 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>02</strong></figcaption></figure>
+            <figure class="photo-card photo-close"><img src="imagenes/foto3.png" alt="Recuerdo 3 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>03</strong></figcaption></figure>
+          </div>
+        </section>
+
+        <section class="chapter chapter-reverse">
+          <div class="chapter-copy" data-reveal>
+            <span class="chapter-number">02</span>
+            <span class="chapter-eyebrow">Capítulo II</span>
+            <h3>Nuestras primeras aventuras</h3>
+            <p>Aprendimos que cualquier lugar podía sentirse especial si estábamos juntos. Coleccionamos risas, paseos improvisados y recuerdos que todavía nos hacen sonreír.</p>
+            <blockquote>“Contigo, hasta los días comunes guardan algo extraordinario.”</blockquote>
+          </div>
+          <div class="photo-cluster" data-reveal>
+            <figure class="photo-card photo-tall"><img src="imagenes/foto4.png" alt="Recuerdo 4 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>04</strong></figcaption></figure>
+            <figure class="photo-card photo-soft"><img src="imagenes/foto5.png" alt="Recuerdo 5 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>05</strong></figcaption></figure>
+            <figure class="photo-card photo-close"><img src="imagenes/foto6.png" alt="Recuerdo 6 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>06</strong></figcaption></figure>
+          </div>
+        </section>
+
+        <section class="chapter">
+          <div class="chapter-copy" data-reveal>
+            <span class="chapter-number">03</span>
+            <span class="chapter-eyebrow">Capítulo III</span>
+            <h3>Creciendo de la mano</h3>
+            <p>No todo fue perfecto, pero siempre elegimos quedarnos, escucharnos y seguir avanzando. Nuestro amor se hizo más fuerte con cada reto superado.</p>
+            <blockquote>“Amar también es elegirnos una y otra vez.”</blockquote>
+          </div>
+          <div class="photo-cluster" data-reveal>
+            <figure class="photo-card photo-tall"><img src="imagenes/foto7.png" alt="Recuerdo 7 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>07</strong></figcaption></figure>
+            <figure class="photo-card photo-soft"><img src="imagenes/foto8.png" alt="Recuerdo 8 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>08</strong></figcaption></figure>
+            <figure class="photo-card photo-close"><img src="imagenes/foto9.png" alt="Recuerdo 9 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>09</strong></figcaption></figure>
+          </div>
+        </section>
+
+        <section class="chapter chapter-reverse">
+          <div class="chapter-copy" data-reveal>
+            <span class="chapter-number">04</span>
+            <span class="chapter-eyebrow">Capítulo IV</span>
+            <h3>Los momentos que atesoramos</h3>
+            <p>En cada fotografía vive una versión de nosotros: espontánea, feliz y completamente real. Son pequeñas ventanas a todo lo bonito que hemos construido.</p>
+            <blockquote>“La felicidad tiene muchos rostros, y casi todos se parecen a ti.”</blockquote>
+          </div>
+          <div class="photo-cluster" data-reveal>
+            <figure class="photo-card photo-tall"><img src="imagenes/foto10.png" alt="Recuerdo 10 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>10</strong></figcaption></figure>
+            <figure class="photo-card photo-soft"><img src="imagenes/foto11.png" alt="Recuerdo 11 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>11</strong></figcaption></figure>
+            <figure class="photo-card photo-close"><img src="imagenes/foto12.png" alt="Recuerdo 12 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>12</strong></figcaption></figure>
+          </div>
+        </section>
+
+        <section class="chapter">
+          <div class="chapter-copy" data-reveal>
+            <span class="chapter-number">05</span>
+            <span class="chapter-eyebrow">Capítulo V</span>
+            <h3>Todo lo que aún nos espera</h3>
+            <p>Nuestra historia sigue escribiéndose. Quedan lugares por conocer, sueños por cumplir y millones de abrazos que todavía no nos hemos dado.</p>
+            <blockquote>“Lo mejor de nosotros todavía está por venir.”</blockquote>
+          </div>
+          <div class="photo-cluster" data-reveal>
+            <figure class="photo-card photo-tall"><img src="imagenes/foto13.png" alt="Recuerdo 13 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>13</strong></figcaption></figure>
+            <figure class="photo-card photo-soft"><img src="imagenes/foto14.png" alt="Recuerdo 14 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>14</strong></figcaption></figure>
+            <figure class="photo-card photo-close"><img src="imagenes/foto15.png" alt="Recuerdo 15 de nuestra historia" loading="lazy" /><figcaption><span>Recuerdo</span><strong>15</strong></figcaption></figure>
+          </div>
+        </section>
+      </div>
+
+      <section class="anniversary-section" data-reveal>
+        <div class="anniversary-card content-width">
+          <div class="anniversary-heading">
+            <span class="anniversary-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3m10-3v3M3 9h18M5 4h14a2 2 0 0 1 2 2v14H3V6a2 2 0 0 1 2-2Zm11.5 9.2a2.2 2.2 0 0 0-3.1 0l-.4.4-.4-.4a2.2 2.2 0 1 0-3.1 3.1L13 19l3.5-2.7a2.2 2.2 0 0 0 0-3.1Z" /></svg>
+            </span>
+            <div>
+              <span class="mini-label">La cuenta regresiva comenzó</span>
+              <h2>Nuestro próximo aniversario</h2>
+            </div>
+          </div>
+          <div class="countdown" aria-label="Tiempo para nuestro próximo aniversario">
+            <div class="countdown-unit"><span class="countdown-number" id="days">00</span><span class="countdown-label">días</span><span class="countdown-dot">·</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="hours">00</span><span class="countdown-label">horas</span><span class="countdown-dot">·</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="minutes">00</span><span class="countdown-label">min</span><span class="countdown-dot">·</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="seconds">00</span><span class="countdown-label">seg</span></div>
+          </div>
+          <p>Cada segundo nos acerca a otro capítulo juntos.</p>
+        </div>
+      </section>
+
+      <section class="video-section content-width" data-reveal>
+        <div class="video-copy">
+          <span class="section-mark">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Zm4 4.5a4 4 0 0 1 0 5m2.5-7.5a7 7 0 0 1 0 10" /></svg>
+            Dale play
+          </span>
+          <h2>Un momento para volver a vivir</h2>
+          <p>Porque hay recuerdos que una fotografía no puede guardar por completo. Este pequeño video conserva el movimiento, las voces y la emoción de aquel instante.</p>
+        </div>
+        <div class="video-frame">
+          <!-- VIDEO: cambia el archivo dentro de la carpeta video. -->
+          <video id="memory-video" controls playsinline preload="metadata" poster="imagenes/foto-15.jpg" aria-label="Video especial de nuestra historia">
+            <source src="video/nuestro-momento.mp4" type="video/mp4" />
+            Tu navegador no puede reproducir este video.
+          </video>
+          <span class="video-duration">00:12</span>
+        </div>
+      </section>
+
+      <section class="dedication-section" data-reveal>
+        <div class="dedication-glow" aria-hidden="true"></div>
+        <svg class="dedication-spark dedication-spark-one" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.7 4.3L6 9l4.3 1.7L12 15l1.7-4.3L18 9l-4.3-1.7L12 3Z" /></svg>
+        <svg class="dedication-spark dedication-spark-two" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.7 4.3L6 9l4.3 1.7L12 15l1.7-4.3L18 9l-4.3-1.7L12 3Z" /></svg>
+        <span class="mini-label">Para el amor de mi vida</span>
+        <h2>Te elegiría en esta<br />y en todas mis vidas.</h2>
+        <!-- DEDICATORIA: este texto también se puede cambiar desde java/script.js. -->
+        <p id="dedication-text">Gracias por ser mi lugar seguro, mi aventura favorita y la persona con quien quiero celebrar cada versión de la vida. Esto es solo una pequeña parte de todo lo que significas para mí.</p>
+        <div class="signature">
+          <span>Con todo mi amor,</span>
+          <strong data-person-two>Mateo</strong>
+        </div>
+        <div class="final-heart" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></svg>
+        </div>
+      </section>
+
+      <footer>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" /></svg>
+        <span>Hecho para <span data-person-one>Valentina</span> &amp; <span data-person-two>Mateo</span></span>
+      </footer>
+    </main>
+  </body>
+</html>
